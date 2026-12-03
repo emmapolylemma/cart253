@@ -1,9 +1,8 @@
 /**
- * Title of Project
- * Author Name
+ * Ricky Party!
+ * Emma Rose Forget
  * 
- * HOW EMBARRASSING! I HAVE NO DESCRIPTION OF MY PROJECT!
- * PLEASE REMOVE A GRADE FROM MY WORK IF IT'S GRADED!
+ * Make the rickies dance and party!
  */
 
 "use strict";
@@ -33,8 +32,7 @@ let rickySanta = { x: 400, y: 300 };
 let rickyHeadphones = { x: 120, y: 480 };
 
 
-
-// create canvas 
+// create canvas
 function setup() {
     createCanvas(800, 650);
 
@@ -51,6 +49,7 @@ function preload() {
     music = loadSound('assets/sounds/club music.mp3')
 
 
+
     // loading ricky images
     duckyRicky = loadImage('assets/images/ducky.png');
 
@@ -59,6 +58,7 @@ function preload() {
     headphonesRicky = loadImage('assets/images/sad_headphones.png');
 
     santaRicky = loadImage('assets/images/hohoho.png');
+
 
 
     //  background image
@@ -77,6 +77,16 @@ function draw() {
     image(club, 0, 0, 800, 650);
     noTint();
 
+    // text at top of screen for the controls of each Ricky
+    pop();
+    textSize(10);
+    text('Happy Ricky = Arrow keys   ||   Happy Ricky = i, j, k, l   ||   Headphones Ricky = t, f, g, h   ||   Duck Ricky = w, a, s, d', 10, 15);
+    fill("white");
+    push();
+
+
+    // ---------
+
     // load in the images
     image(duckyRicky, rickyDuck.x, rickyDuck.y, ricky.width, ricky.height);
 
@@ -86,6 +96,8 @@ function draw() {
 
     image(santaRicky, rickySanta.x, rickySanta.y, ricky.width, ricky.height);
 
+
+    // ---------
 
     // movement for happy ricky
     if (keyIsDown(UP_ARROW)) {
@@ -157,9 +169,6 @@ function draw() {
     if (keyIsDown(70)) { // f
         rickyHeadphones.x -= 4;
     }
-
-
-
 }
 
 
