@@ -1,6 +1,6 @@
-# TITLE OF PROJECT
+# Club Ricky!
 
-AUTHOR NAME
+Emma Rose Forget
 
 [View this project online](URL_FOR_THE_RUNNING_PROJECT)
 
@@ -10,7 +10,7 @@ By pressing [w, a, s, d], [t, f, g, h], [i, h, j, k] and the arrows, rickys will
 
 ## Attribution
 
-
+> - All drawings in this project are made and drawn by me
 > - This project uses [p5.js](https://p5js.org).
 > - For KeyIsDown, the letters are turned into numbers, website Toptal to help convert! [JavaScript Key Code](https://www.toptal.com/developers/keycode)
 

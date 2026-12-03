@@ -20,6 +20,9 @@ let happyRicky;
 let headphonesRicky;
 let santaRicky;
 
+// background image
+let club;
+
 // Control ricky's movements
 let rickyHappy = { x: 30, y: 50 };
 let rickyDuck = { x: 500, y: 50 };
@@ -30,13 +33,16 @@ let rickyHeadphones = { x: 100, y: 500 };
 
 // create canvas 
 function setup() {
-    createCanvas(800, 800);
+    createCanvas(800, 650);
+
 
 }
+
 
 // loading the images
 function preload() {
 
+    // rickies
     duckyRicky = loadImage('assets/images/ducky.png');
 
     happyRicky = loadImage('assets/images/happy ricky.png');
@@ -44,6 +50,9 @@ function preload() {
     headphonesRicky = loadImage('assets/images/sad_headphones.png');
 
     santaRicky = loadImage('assets/images/hohoho.png');
+
+    //  background image
+    club = loadImage('assets/images/club background.jpg')
 
 }
 
@@ -53,6 +62,11 @@ function draw() {
     // background color
     background("pink");
 
+    // background
+    tint(255, 100);
+    image(club, 0, 0, 800, 650);
+    noTint();
+
     // load in the images
     image(duckyRicky, rickyDuck.x, rickyDuck.y, ricky.width, ricky.height);
 
@@ -61,7 +75,6 @@ function draw() {
     image(headphonesRicky, rickyHeadphones.x, rickyHeadphones.y, ricky.width, ricky.height);
 
     image(santaRicky, rickySanta.x, rickySanta.y, ricky.width, ricky.height);
-
 
 
     // movement for happy ricky
@@ -134,4 +147,10 @@ function draw() {
     if (keyIsDown(70)) { // f
         rickyHeadphones.x -= 4;
     }
+
+
+
 }
+
+
+
