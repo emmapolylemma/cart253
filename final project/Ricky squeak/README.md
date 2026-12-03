@@ -12,6 +12,7 @@ For this project, you must click the screen with your mouse to see what the rick
 
 > - This project uses [p5.js](https://p5js.org).
 > - All images were taken off the internet
+> - squeak gotten off [internet](https://pixabay.com/sound-effects/search/squeak/)
 
 
 ## License

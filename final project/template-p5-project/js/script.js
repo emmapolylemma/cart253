@@ -10,7 +10,7 @@
 
 // variable for width and height of the rickies
 let ricky = {
-    width: 240,
+    width: 220,
     height: 200,
 };
 
@@ -24,18 +24,16 @@ let santaRicky;
 let club;
 
 // Control ricky's movements
-let rickyHappy = { x: 30, y: 50 };
-let rickyDuck = { x: 500, y: 50 };
+let rickyHappy = { x: 30, y: 300 };
+let rickyDuck = { x: 500, y: 450 };
 let rickySanta = { x: 400, y: 300 };
-let rickyHeadphones = { x: 100, y: 500 };
+let rickyHeadphones = { x: 120, y: 480 };
 
 
 
 // create canvas 
 function setup() {
     createCanvas(800, 650);
-
-
 }
 
 
@@ -51,6 +49,7 @@ function preload() {
 
     santaRicky = loadImage('assets/images/hohoho.png');
 
+
     //  background image
     club = loadImage('assets/images/club background.jpg')
 
@@ -62,7 +61,7 @@ function draw() {
     // background color
     background("pink");
 
-    // background
+    // background image
     tint(255, 100);
     image(club, 0, 0, 800, 650);
     noTint();
@@ -96,7 +95,7 @@ function draw() {
 
 
     // movment for ducky ricky
-    //  Reference for translating letters to numbers: Check readme! (its website)
+    //  Reference for translating letters to numbers: Check README! (its website)
     if (keyIsDown(87)) { // W
         rickyDuck.y -= 5;
     }
