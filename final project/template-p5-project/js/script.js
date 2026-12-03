@@ -8,17 +8,20 @@
 
 "use strict";
 
-/**
- * OH LOOK I DIDN'T DESCRIBE SETUP!!
-*/
-function setup() {
+let img;
 
+// create canvas and color it
+function setup() {
+    createCanvas(800, 800);
+    background("pink");
+}
+
+function preload() {
+
+    loadImage("assets/images/ducky.png");
 }
 
 
-/**
- * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
-*/
 function draw() {
-
+    image(img, 100, 100, 100, 100);
 }
