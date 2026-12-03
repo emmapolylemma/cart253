@@ -215,4 +215,14 @@
 ### Final Project
 
 --------
-[Journal entry for the final project](./final%20project/journal%20entry.md)
+ [Journal entry for the final project](./final%20project/journal%20entry.md)
+
+ ![Screenshot](./final%20project/Final%20prototypes%20ss.png)
+
+ [View online (Prototype: Motivational words from Ricky)](https://emmapolylemma.github.io/cart253/final%20project/Ricky%20squeak/)
+
+ [View online (Prototype: Color-in Ricky)](https://emmapolylemma.github.io/cart253/final%20project/Ricky%20Art/)
+
+ [View online (Prototype: Club Ricky)](https://emmapolylemma.github.io/cart253/final%20project/club%20ricky/)
+
+ [View codes](https://github.com/emmapolylemma/cart253/tree/main/final%20project)
