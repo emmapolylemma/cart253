@@ -20,5 +20,6 @@ What I would like to do is about my emotional support stuffed animal (funny i kn
 
 my first small project will be an array of all the differet types of rickys, all with texts, probably motivational quotes or upbringing words. It will also play a squeaky toy sound once the mouse is pressed
 
-my second project is my most disappointing one. I used AI to help me generate the code. I asked ai to help me understand the code and what / why to write it. Im disappointed I did this.
+my second project will be a more time consumming project. I used loops and arrays to achieve my goal. Since my code would be simple, I wanted to make it time consuming but placing dots across the canvas to make the outline of ricky. I then coded a green dot that appears wherever you click, to draw him in
 
+my third project will have simple art drawn by me, it'll be 4 different rickies (the happy one, the one with headphones, the santa clause, and the one with a ducky floaty.) I want it to be where you can move the rickys.
