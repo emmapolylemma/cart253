@@ -6,13 +6,15 @@ Emma Rose Forget
 
 ## Description
 
-By pressing [w, a, s, d], [t, f, g, h], [i, h, j, k] and the arrows, rickys will run around 
+This is a club full of rickies! Move them and make them dance! 
+By pressing [w, a, s, d], [t, f, g, h], [i, h, j, k] and [the arrow keys], the rickies will move around and dance!
 
 ## Attribution
 
 > - All drawings in this project are made and drawn by me
 > - This project uses [p5.js](https://p5js.org).
 > - For KeyIsDown, the letters are turned into numbers, website Toptal to help convert! [JavaScript Key Code](https://www.toptal.com/developers/keycode)
+> - the music comes from [Pixabay](https://pixabay.com/music/search/club/)
 
 ## License
 

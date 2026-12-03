@@ -8,6 +8,9 @@
 
 "use strict";
 
+let music;
+
+
 // variable for width and height of the rickies
 let ricky = {
     width: 220,
@@ -34,13 +37,21 @@ let rickyHeadphones = { x: 120, y: 480 };
 // create canvas 
 function setup() {
     createCanvas(800, 650);
+
+    // playing and volume of the music
+    music.play();
+    music.setVolume(0.1)
 }
 
 
-// loading the images
+// loading the assets 
 function preload() {
 
-    // rickies
+    // music
+    music = loadSound('assets/sounds/club music.mp3')
+
+
+    // loading ricky images
     duckyRicky = loadImage('assets/images/ducky.png');
 
     happyRicky = loadImage('assets/images/happy ricky.png');
