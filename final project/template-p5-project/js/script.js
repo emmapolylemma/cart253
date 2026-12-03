@@ -97,6 +97,6 @@ function draw() {
     }
 
     if (keyIsDown(83)) { // S
-        rickyDas.y += 5;
+        rickyDuck.y += 5;
     }
 }
