@@ -65,14 +65,6 @@ function draw() {
 
 
     // movement for happy ricky
-    if (keyIsDown(LEFT_ARROW)) {
-        rickyHappy.x -= 2;
-    }
-
-    if (keyIsDown(RIGHT_ARROW)) {
-        rickyHappy.x += 2;
-    }
-
     if (keyIsDown(UP_ARROW)) {
         rickyHappy.y -= 2;
     }
@@ -81,9 +73,25 @@ function draw() {
         rickyHappy.y += 2;
     }
 
+    if (keyIsDown(LEFT_ARROW)) {
+        rickyHappy.x -= 2;
+    }
+
+    if (keyIsDown(RIGHT_ARROW)) {
+        rickyHappy.x += 2;
+    }
+
 
     // movment for ducky ricky
-    // Letters turned into numbers according to p5js!!!
+    //  Reference for translating letters to numbers: Check readme! (its website)
+    if (keyIsDown(87)) { // W
+        rickyDuck.y -= 5;
+    }
+
+    if (keyIsDown(83)) { // S
+        rickyDuck.y += 5;
+    }
+
     if (keyIsDown(65)) { // A
         rickyDuck.x -= 5;
     }
@@ -92,11 +100,38 @@ function draw() {
         rickyDuck.x += 5;
     }
 
-    if (keyIsDown(87)) { // W
-        rickyDuck.y -= 5;
+
+    // movement for ricky with santa hat
+    if (keyIsDown(73)) { // i
+        rickySanta.y -= 3;
     }
 
-    if (keyIsDown(83)) { // S
-        rickyDuck.y += 5;
+    if (keyIsDown(75)) { // k
+        rickySanta.y += 3;
+    }
+
+    if (keyIsDown(76)) { // l (L)
+        rickySanta.x += 3;
+    }
+
+    if (keyIsDown(74)) { // j
+        rickySanta.x -= 3;
+    }
+
+    // movment for rick wit headphones
+    if (keyIsDown(84)) { // t
+        rickyHeadphones.y -= 4;
+    }
+
+    if (keyIsDown(71)) { // g
+        rickyHeadphones.y += 4;
+    }
+
+    if (keyIsDown(72)) { // h
+        rickyHeadphones.x += 4;
+    }
+
+    if (keyIsDown(70)) { // f
+        rickyHeadphones.x -= 4;
     }
 }

@@ -6,16 +6,14 @@ AUTHOR NAME
 
 ## Description
 
-This description should help the reader understand what the program is, anything they should know to be able to experience it (controls, special features, etc.), and what the desired user experience is. For example:
+By pressing [w, a, s, d], [t, f, g, h], [i, h, j, k] and the arrows, rickys will run around 
 
 ## Attribution
 
-This bit should attribute any code, assets or other elements used taken from other sources. For example:
 
 > - This project uses [p5.js](https://p5js.org).
 > - For KeyIsDown, the letters are turned into numbers, website Toptal to help convert! [JavaScript Key Code](https://www.toptal.com/developers/keycode)
 
 ## License
-
 
 > This project is licensed under a Creative Commons Attribution ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en)) license with the exception of libraries and other components with their own licenses.
