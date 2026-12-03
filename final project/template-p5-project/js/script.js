@@ -8,7 +8,16 @@
 
 "use strict";
 
-let img;
+let duckyRicky;
+let happyRicky;
+let headphonesRicky;
+let santaRicky;
+
+// variable 
+let ricky = {
+    width: 240,
+    height: 200,
+};
 
 // create canvas and color it
 function setup() {
@@ -16,12 +25,26 @@ function setup() {
     background("pink");
 }
 
+// loading the images
 function preload() {
 
-    loadImage("assets/images/ducky.png");
+    duckyRicky = loadImage('assets/images/ducky.png');
+
+    happyRicky = loadImage('assets/images/happy ricky.png');
+
+    headphonesRicky = loadImage('assets/images/sad_headphones.png');
+
+    santaRicky = loadImage('assets/images/hohoho.png');
+
 }
 
-
+// drawing the images and their position
 function draw() {
-    image(img, 100, 100, 100, 100);
+    image(duckyRicky, 30, 50, ricky.width, ricky.height);
+
+    image(happyRicky, 500, 50, ricky.width, ricky.height);
+
+    image(headphonesRicky, 300, 10, ricky.width, ricky.height);
+
+    image(santaRicky, 400, 200, ricky.width, ricky.height);
 }
