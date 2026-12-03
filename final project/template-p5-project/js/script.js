@@ -44,7 +44,7 @@ function draw() {
 
     image(happyRicky, 500, 50, ricky.width, ricky.height);
 
-    image(headphonesRicky, 300, 10, ricky.width, ricky.height);
+    image(headphonesRicky, 100, 500, ricky.width, ricky.height);
 
-    image(santaRicky, 400, 200, ricky.width, ricky.height);
+    image(santaRicky, 400, 300, ricky.width, ricky.height);
 }
